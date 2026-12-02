@@ -1,0 +1,20 @@
+{"id": "d01", "text": "Para redefinir sua senha, abra Configurações, escolha Segurança e clique em Esqueci a senha. Enviaremos um link por e-mail."}
+{"id": "d02", "text": "To reset your password, open Settings, choose Security and click Forgot password. We send a link by email."}
+{"id": "d03", "text": "Faturas em PDF ficam em Cobrança. Cada fatura mostra o período, o valor e o número do pedido."}
+{"id": "d04", "text": "Invoices are available as PDF under Billing. Each invoice shows the period, the amount and the order number."}
+{"id": "d05", "text": "O limite de requisições da API é de 100 chamadas por minuto. Acima disso a resposta é o erro 429."}
+{"id": "d06", "text": "The API rate limit is 100 calls per minute. Above that the response is error 429 Too Many Requests."}
+{"id": "d07", "text": "Webhooks enviam eventos para sua URL. Cada entrega é repetida até três vezes se o servidor não responder com status 200."}
+{"id": "d08", "text": "Webhooks deliver events to your URL. A delivery is retried up to three times when your server does not answer with status 200."}
+{"id": "d09", "text": "Para cancelar a assinatura, vá em Cobrança e clique em Cancelar plano. O acesso continua até o fim do período pago."}
+{"id": "d10", "text": "To cancel your subscription, go to Billing and click Cancel plan. Access continues until the end of the paid period."}
+{"id": "d11", "text": "A autenticação em dois fatores usa um aplicativo gerador de códigos. Guarde os códigos de recuperação em local seguro."}
+{"id": "d12", "text": "Two-factor authentication uses a code generator app. Keep your recovery codes in a safe place."}
+{"id": "d13", "text": "Exportar dados: em Configurações, escolha Exportar e selecione CSV ou JSON. O arquivo chega por e-mail em até uma hora."}
+{"id": "d14", "text": "Data export: in Settings choose Export and pick CSV or JSON. The file arrives by email within one hour."}
+{"id": "d15", "text": "Convide colegas em Equipe. Papéis disponíveis: administrador, editor e leitor. Somente administradores alteram papéis."}
+{"id": "d16", "text": "Invite colleagues under Team. Available roles are admin, editor and viewer. Only admins can change roles."}
+{"id": "d17", "text": "A chave de API aparece uma única vez na criação. Se você a perdeu, gere uma nova e revogue a antiga."}
+{"id": "d18", "text": "The API key is shown only once when created. If you lost it, generate a new one and revoke the old one."}
+{"id": "d19", "text": "Planos anuais têm desconto de vinte por cento. A troca de plano mensal para anual vale na próxima renovação."}
+{"id": "d20", "text": "Annual plans have a twenty percent discount. Switching from monthly to annual takes effect at the next renewal."}

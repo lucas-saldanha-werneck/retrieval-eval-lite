@@ -1,0 +1,20 @@
+[project]
+name = "retrieval-eval-lite"
+version = "0.1.0"
+description = "Tiny offline harness: BM25 vs toy vector vs RRF, scored with Recall@k and MRR on a golden set"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+retrieval-eval = "retrieval_eval.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

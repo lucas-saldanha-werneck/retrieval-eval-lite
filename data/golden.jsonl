@@ -1,0 +1,20 @@
+{"id": "q01", "question": "como redefinir minha senha", "relevant": ["d01"]}
+{"id": "q02", "question": "I forgot my password, what do I do", "relevant": ["d02"]}
+{"id": "q03", "question": "where do I download my invoice", "relevant": ["d04"]}
+{"id": "q04", "question": "onde acho a nota do pagamento em pdf", "relevant": ["d03"]}
+{"id": "q05", "question": "erro 429 na API", "relevant": ["d05"]}
+{"id": "q06", "question": "why am I getting Too Many Requests", "relevant": ["d06"]}
+{"id": "q07", "question": "o webhook não chegou, tenta de novo?", "relevant": ["d07"]}
+{"id": "q08", "question": "how many times does a webhook retry", "relevant": ["d08"]}
+{"id": "q09", "question": "quero parar de pagar o plano", "relevant": ["d09"]}
+{"id": "q10", "question": "stop my subscription", "relevant": ["d10"]}
+{"id": "q11", "question": "códigos de recuperação do 2FA", "relevant": ["d11"]}
+{"id": "q12", "question": "lost my authenticator, recovery codes", "relevant": ["d12"]}
+{"id": "q13", "question": "baixar meus dados em csv", "relevant": ["d13"]}
+{"id": "q14", "question": "download everything as JSON", "relevant": ["d14"]}
+{"id": "q15", "question": "quem pode mudar o papel de um usuario", "relevant": ["d15"]}
+{"id": "q16", "question": "can an editor change roles", "relevant": ["d16"]}
+{"id": "q17", "question": "perdi a chave da API", "relevant": ["d17"]}
+{"id": "q18", "question": "I lost my API key", "relevant": ["d18"]}
+{"id": "q19", "question": "tem desconto no plano anual", "relevant": ["d19"]}
+{"id": "q20", "question": "is yearly billing cheaper", "relevant": ["d20"]}
